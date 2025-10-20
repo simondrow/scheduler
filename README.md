@@ -1,6 +1,5 @@
-# Node.js Example Project
-
-This is a simple Node.js server application example that demonstrates basic HTTP server functionality.
+# Backend configuration service
+built using NodeJS, Express.js and MongoDB
 
 ## Project Description
 
